@@ -1,13 +1,15 @@
 {
   "name": "Bog Hop Tag",
-  "short_name": "Bog Hop Tag",
-  "start_url": "./index.html",
-  "display": "fullscreen",
+  "short_name": "Bog Hop",
+  "description": "A VR frog tag game",
+  "start_url": "/Bog-hop/",
+  "scope": "/Bog-hop/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#14170f",
+  "theme_color": "#14170f",
   "icons": [
-    {
-      "src": "https://placeholder.com",
-      "sizes": "512x512",
-      "type": "image/png"
-    }
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
